@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* body  */
+body{
+    font-family: 'Poppins', Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #f8f8f8;
+    color: #333;
+}
+/* css of navigation */
+header {
+    background: #222;
+    color: white;
+    padding: 15px 30px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav .nav-links {
+    list-style: none;
+    display: flex;
+}
+nav .nav-links li {
+    margin-left: 3em;
+}
+nav .nav-links li a {
+    text-decoration: none;
+    color: white;
+    transition: 2s;
+}
+nav .nav-links a:hover {
+    color: #ff9800;
+}
+nav .logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+/* CSS of Hero Section  */
+.hero {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    justify-content: space-between;
+    padding: 3%;
+}
+.hero-text h2 {
+    font-size: 2em;
+}
+.hero-text span {
+    color: #ff9800;
+}
+.hero .btn {
+    display: inline-block;
+    color: white;
+    background-color: #ff9800;
+    text-decoration: none;
+    padding: 1em 2em;
+    margin-top: 4em;
+    border-radius: 8% ;
+    font-size: 20px;
+
+}
+.hero .btn:hover {
+    background: #e68900;
+}
+.hero-img img {
+    width: 300px;
+    border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+/* css for section area  */
+section{
+    padding: 60px 20px;
+    text-align: center;
+}
+h2 {
+    color: #222;
+    margin-bottom: 20px;
+}
+.service-box {
+    background: white;
+    display: inline-block;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    /* transition: ; */
+}
+.service-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2 );
+}
+/* footer  */
+footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    font-size: 14px;
+    padding: 15px;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* for tablate */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+    .about, .contact {
+        padding: 20px;
+    } 
+}
+/* for mobile  */
+@media (max-width:480px) {
+    h1 {
+        font-size: 10px;
+    }
+    p {
+        font-size: 9px;
+    }
+    .icons {
+        font-size: 20;
+    }
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
